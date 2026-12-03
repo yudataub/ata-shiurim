@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>שיעורי תורה בקרית אתא</title>
+<meta name="description" content="כל שיעורי התורה בקרית אתא במקום אחד: כוללים לפנסיונרים, דף יומי, שיעורי ערב, שישי ושבת, שיעורים לנשים, לילדים ולנוער. יודעים על שיעור נוסף? כתבו לנו בחלון ונכניס אותו.">
+<meta property="og:title" content="📖 איפה יש שיעור הערב? כל שיעורי התורה בקרית אתא">
+<meta property="og:description" content="דף יומי, כוללים, שיעורי ערב, שבת, נשים ונוער – יותר מ-110 שיעורים קבועים, עם חיפוש לפי רב, בית כנסת ויום. חסר שיעור? הבוט מכניס אותו מיד.">
+<meta property="og:url" content="https://www.kol-toda.co.il/ata-shiurim/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="הקול החמישי">
+<meta property="og:image" content="https://yudataub.github.io/kol-toda-img-4/ata-shiurim/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1A6FA8;--pink:#E8337A;--gold:#F5C842;--ink:#152536;--ink2:#46586b;--bg:#F5F3EE;--line:#e6e2d8;--new:#E8337A;--c:#1A6FA8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Heebo,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--blue)}
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.18) 0 120px,transparent 121px),radial-gradient(circle at 8% 90%,rgba(245,200,66,.25) 0 150px,transparent 151px),linear-gradient(135deg,#0E3B5C 0%,#1A6FA8 50%,#5B3FA8 100%);color:#fff;padding:40px 16px 82px;text-align:center}
+.hero.noai{padding-bottom:40px}
+.hero .kick{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 14px;font-size:14px;letter-spacing:.3px}
+.hero h1{font-family:"Frank Ruhl Libre",serif;font-weight:900;font-size:clamp(34px,7vw,56px);margin:12px 0 6px;text-shadow:0 3px 18px rgba(0,0,0,.25)}
+.hero p{margin:0;opacity:.95;font-size:clamp(16px,2.6vw,19px)}
+.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stats div{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:14px;padding:8px 16px;min-width:96px}
+.stats b{display:block;font-size:24px;font-weight:800;line-height:1.1;color:var(--gold)}
+.stats span{font-size:13px;opacity:.9}
+.hero .meta{margin-top:14px;font-size:13.5px;opacity:.8}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+/* AI box */
+.ask{background:#fff;border-radius:20px;box-shadow:0 12px 34px rgba(14,59,92,.18);margin:-54px auto 20px;padding:18px 20px 14px;border-top:5px solid var(--gold);position:relative}
+.ask h2{margin:0 0 4px;font-size:19px}
+.ask .sub{margin:0 0 10px;color:var(--ink2);font-size:15px}
+.chat{max-height:420px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.chat:empty{display:none}
+.msg{max-width:88%;padding:9px 13px;border-radius:14px;white-space:pre-wrap;font-size:15.5px}
+.msg.u{align-self:flex-start;background:#DDEFFB;border-bottom-right-radius:4px}
+.msg.a{align-self:flex-end;background:#FFF6D6;border-bottom-left-radius:4px}
+.msg.err{background:#ffe3e3}
+.typing{align-self:flex-end;color:var(--ink2);font-size:14px}
+.row{display:flex;gap:8px;align-items:flex-end}
+.row textarea{flex:1;resize:vertical;min-height:52px;max-height:200px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font:inherit;font-size:16px;background:#FCFBF8}
+.row textarea:focus{outline:2px solid var(--gold);border-color:transparent}
+.btn{background:var(--pink);color:#fff;border:0;border-radius:12px;padding:12px 20px;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+.btn:disabled{opacity:.5;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink2);border:1.5px solid var(--line)}
+.btn.ok{background:#1f9d55}
+.confirm{align-self:stretch;border:2px dashed var(--c);border-radius:14px;padding:12px;background:#FCFBF8}
+.confirm .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.confirm .who{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.confirm .who input{flex:1;min-width:140px;border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit}
+.note{font-size:13px;color:#6b7785;margin:6px 0 0}
+/* sticky bar: search + topics */
+.bar{position:sticky;top:0;z-index:5;background:rgba(245,243,238,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);margin:0 -16px 16px;padding:10px 16px 8px;border-bottom:1px solid var(--line)}
+.tools{display:flex;gap:8px;align-items:center}
+.tools input{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;font:inherit;font-size:16px;background:#fff}
+.tools input:focus{outline:2px solid var(--blue);border-color:transparent}
+.wa{display:inline-block;background:#25D366;color:#fff;text-decoration:none;border-radius:999px;padding:9px 14px;font-weight:700;white-space:nowrap;font-size:15px}
+.toc{display:flex;gap:7px;margin:9px 0 0;padding:0 0 3px;list-style:none;overflow-x:auto;scrollbar-width:thin}
+.toc a{display:flex;align-items:center;gap:5px;white-space:nowrap;background:#fff;border:1.5px solid color-mix(in srgb,var(--c) 35%,#fff);color:var(--c);border-radius:999px;padding:5px 12px;text-decoration:none;font-weight:700;font-size:14.5px;transition:.15s}
+.toc a i{font-style:normal;background:var(--c);color:#fff;border-radius:999px;font-size:11.5px;padding:0 7px;line-height:18px}
+.toc a:hover{background:var(--c);color:#fff}
+.toc a:hover i{background:#fff;color:var(--c)}
+/* sections */
+section.cat{background:#fff;border-radius:22px;box-shadow:0 4px 18px rgba(30,30,60,.07);margin:0 0 24px;overflow:hidden;scroll-margin-top:110px;border:1px solid color-mix(in srgb,var(--c) 18%,#fff)}
+.cat>header{display:flex;gap:14px;align-items:center;padding:16px 20px;background:linear-gradient(120deg,var(--c),color-mix(in srgb,var(--c) 70%,#000));color:#fff}
+.cat>header .ic{flex:none;width:52px;height:52px;border-radius:16px;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:28px}
+.cat>header h2{margin:0;font-family:"Frank Ruhl Libre",serif;font-size:26px;line-height:1.15}
+.cat>header p{margin:2px 0 0;opacity:.9;font-size:14.5px}
+.cat>header .cnt{margin-inline-start:auto;background:#fff;color:var(--c);border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:800;white-space:nowrap}
+.grp{margin:16px 20px 0;font-weight:800;color:var(--c);display:flex;align-items:center;gap:10px}
+.grp:after{content:"";flex:1;height:2px;background:color-mix(in srgb,var(--c) 18%,#fff);border-radius:2px}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr));gap:14px;padding:14px 20px 20px}
+.it{border:1px solid color-mix(in srgb,var(--c) 20%,#fff);border-inline-start:5px solid var(--c);border-radius:14px;padding:12px 14px;position:relative;background:color-mix(in srgb,var(--c) 4%,#fff);transition:transform .15s,box-shadow .15s}
+.it:hover{transform:translateY(-2px);box-shadow:0 8px 20px color-mix(in srgb,var(--c) 18%,transparent)}
+.it .tm{display:inline-block;font-weight:800;color:#fff;background:var(--c);border-radius:9px;padding:2px 10px;font-size:14.5px}
+.it .pl{font-weight:800;margin-top:8px;font-size:16.5px}
+.it .sb{margin-top:4px;color:var(--ink)}
+.it .rb{color:var(--ink2);margin-top:3px;font-size:15px}
+.it .nt{font-size:14px;color:#6b6b6b;margin-top:6px;white-space:pre-wrap;background:#fff;border-radius:8px;padding:5px 8px;border:1px dashed var(--line)}
+.it .ct{margin-top:6px;font-size:15px}
+.it .ct a{font-weight:700;color:var(--c)}
+.it .src{font-size:12px;color:#9a9a9a;margin-top:7px}
+.it.web{border-color:var(--new);border-inline-start-color:var(--new);background:#FFF7FB}
+.badge{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 9px;margin-bottom:6px}
+.badge.new{background:var(--new);color:#fff}
+.badge.upd{background:var(--gold);color:var(--ink)}
+.badge.cancel{background:#888;color:#fff}
+.zoom{display:inline-block;margin-top:6px;background:var(--c);color:#fff;text-decoration:none;border-radius:9px;padding:4px 10px;font-size:14px}
+/* weekday bands (women) */
+.dnav{display:flex;flex-wrap:wrap;gap:6px;padding:14px 20px 0}
+.dnav a{text-decoration:none;font-weight:800;font-size:14px;color:#fff;background:var(--d);border-radius:10px;padding:5px 12px;box-shadow:0 2px 6px color-mix(in srgb,var(--d) 35%,transparent)}
+.dband{margin:22px 0 0;padding:10px 20px;display:flex;align-items:center;gap:12px;background:linear-gradient(270deg,var(--d) 0%,var(--d) 35%,color-mix(in srgb,var(--d) 45%,#fff) 80%,color-mix(in srgb,var(--d) 12%,#fff) 100%);color:#fff;scroll-margin-top:110px}
+.dband b{font-family:"Frank Ruhl Libre",serif;font-size:23px;font-weight:900;text-shadow:0 1px 4px rgba(0,0,0,.2)}
+.dband span{background:rgba(255,255,255,.9);color:var(--d);font-weight:800;font-size:13px;border-radius:999px;padding:2px 10px}
+.dband:after{display:none}
+.hidden{display:none!important}
+.empty{text-align:center;color:var(--ink2);padding:20px}
+.sig{background:linear-gradient(135deg,#FFF6D6,#E6F2FB);border:1.5px solid var(--gold);border-radius:16px;padding:16px 18px;margin:26px 0 12px;text-align:center}
+.sig a{font-weight:700}
+footer.f{text-align:center;color:var(--ink2);font-size:14px;padding:6px 16px 30px}
+@media (max-width:560px){.ask{padding:14px 12px}.items{padding:12px 12px 16px}.grp{margin:14px 12px 0}.cat>header{padding:13px 12px}.cat>header h2{font-size:22px}.cat>header .ic{width:44px;height:44px;font-size:24px}.cat>header p{display:none}.row{flex-direction:column;align-items:stretch}.wa .t{display:none}.stats div{min-width:80px;padding:6px 10px}}
+.heroimg{display:block;width:min(580px,100%);height:auto;margin:20px auto 0;border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.35);border:3px solid rgba(255,255,255,.65)}
+a.wz{color:inherit;text-decoration:underline;text-decoration-color:rgba(51,204,255,.7);text-underline-offset:3px}
+a.wz .wzb{display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:#33A9E0;border-radius:999px;padding:1px 9px;margin-right:4px;text-decoration:none;vertical-align:1px;white-space:nowrap}
+</style>
+<link rel="canonical" href="https://www.kol-toda.co.il/ata-shiurim/">
+<script async src="https://www.kol-toda.co.il/a.js"></script>
+</head>
+<body>
+<div class="hero">
+  <span class="kick">📍 קרית אתא · מדריך לכל הקהילה</span>
+  <h1>שיעורי תורה בקרית אתא</h1>
+  <p>לגברים, לנשים, לילדים ולנוער — מצאו את השיעור שלכם</p>
+  <div class="stats" id="stats"></div>
+  <div class="meta" id="meta"></div>
+  <img class="heroimg" src="https://yudataub.github.io/kol-toda-img-4/ata-shiurim/img/og.jpg" alt="שיעורי תורה בקרית אתא" width="1200" height="630">
+</div>
+
+<div class="wrap">
+  <div class="ask hidden" id="ask">
+    <h2>🤖 יודעים על שיעור תורה שלא מופיע כאן? משהו השתנה?</h2>
+    <p class="sub">כתבו כאן במילים שלכם (איפה, מתי, מה לומדים ומי מוסר). אשאל כמה שאלות קצרות כדי לדייק, ואכניס את השיעור לדף במקום הנכון.</p>
+    <div class="chat" id="chat" aria-live="polite"></div>
+    <div class="row">
+      <textarea id="inp" placeholder="למשל: בבית הכנסת אוהל משה ברחוב הרצל יש שיעור גמרא כל יום שלישי בשמונה בערב עם הרב כהן" rows="2"></textarea>
+      <button class="btn" id="send">שליחה</button>
+    </div>
+    <p class="note">השיעור יופיע מיד עם התווית "נוסף ע"י גולש", ויאומת בהמשך. אין צורך להירשם.</p>
+  </div>
+
+  <div class="bar">
+    <div class="tools">
+      <input id="q" type="search" placeholder="🔎 רב, בית כנסת, רחוב, נושא, יום…" aria-label="חיפוש שיעור">
+      <a class="wa" href="/ata-tfilot/" style="background:#764ba2">🕍<span class="t"> זמני תפילות</span></a>
+      <a class="wa" href="https://wa.me/9720527139520" target="_blank" rel="noopener">💬<span class="t"> עדכונים</span></a>
+    </div>
+    <ul class="toc" id="toc"></ul>
+  </div>
+  <div id="cats"><div class="empty">טוען את השיעורים…</div></div>
+  <div class="empty hidden" id="none">לא נמצא שיעור מתאים לחיפוש. יודעים על שיעור כזה? כתבו ל-052-7139520 🙂</div>
+
+  <div class="sig">
+    📚 עוד חומרי לימוד – חינם, במאגר הקול החמישי: <a href="https://www.kol-toda.co.il/search/" target="_blank" rel="noopener">חיפוש במאגר</a><br>
+    המאגר המלא: <a href="https://www.kol-toda.co.il/" target="_blank" rel="noopener">https://www.kol-toda.co.il/</a>
+  </div>
+</div>
+<footer class="f">לשאלות ועדכונים: 📱 <a href="tel:0527139520">052-7139520</a> — הרב יהודה טאוב</footer>
+
+<script>
+(function(){
+var API = "https://kol-ata.kol-bot.workers.dev/ata";
+var DATA = (location.hostname.indexOf("kol-toda") >= 0 ? "/ata-shiurim/" : "") + "lessons.json";
+var CATN = {kolelim:"כוללים לפנסיונרים",daf:"דף היומי",boker:"שיעורי בוקר",mincha:"מנחה–ערבית",erev:"שיעורי ערב",shishi:"יום שישי",shabbat:"שבת קודש",nashim:"שיעורים לנשים",noar:"ילדים ונוער",kiruv:"קירוב רחוקים",online:"שיעורים בזום"};
+var COL = {kolelim:"#6D4BC4",daf:"#1A6FA8",boker:"#E07B12",mincha:"#0E8F83",erev:"#2E3F9E",shishi:"#A8740A",shabbat:"#8E2D5A",nashim:"#D13F78",noar:"#2B8F3A",kiruv:"#0090BE",online:"#5F7380"};
+function col(k){ return COL[k]||"#1A6FA8"; }
+var DCOL = {1:"#E4572E",2:"#E8A10C",3:"#24A06B",4:"#2D7DD2",5:"#7B4FC9",6:"#A8740A",7:"#8E2D5A"};
+function cnt(items){ return items.filter(function(x){ return !x.dup; }).length; }
+var data = null, live = [];
+function el(tag, cls, txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
+// Waze links on addresses (user 25.11.2026: "clicking an address opens Waze"). city=false: don't add "קרית אתא".
+function wazeUrl(q, city){
+  q=String(q||"").replace(/\([^)]*\)/g,"").replace(/\s+/g," ").replace(/[,\s–—-]+$/,"").trim();
+  if(city!==false && !/קרית|קריית|חיפה|רכסים|מוצקין|ביאליק|נשר|טבעון|עכו|נהרי|כפר |מושב|קיבוץ|צור שלום|ים\b/.test(q)) q+=", קרית אתא";
+  return "https://waze.com/ul?q="+encodeURIComponent(q)+"&navigate=yes";
+}
+function wazeLink(label, q, city){
+  var a=document.createElement("a"); a.className="wz"; a.href=wazeUrl(q, city); a.target="_blank"; a.rel="noopener";
+  a.title="ניווט בווייז"; a.appendChild(document.createTextNode(label+" ")); var c=document.createElement("span"); c.className="wzb"; c.textContent="🚗 ווייז"; a.appendChild(c); return a;
+}
+var KADDR={};   // synagogue name → address, from the synagogues page (knesset_build.py "addr")
+function normP(s){ s=String(s||"").replace(/["'׳״]/g,"").trim().replace(/^(בית הכנסת|בית כנסת|ביהכנס|ביכנ)\s+/,""); return s.replace(/\s+/g," ").trim(); }
+fetch("/ata-knesset/list.json",{cache:"no-cache"}).then(function(r){return r.json();}).then(function(d){ KADDR=d.addr||{}; if(typeof data!=="undefined"&&data) render(); }).catch(function(){});
+
+function tel(s){ return s.replace(/(0\d{1,2}-?\d{3}-?\d{4}|0\d{8,9})/g, "\u0001$1\u0001"); }
+function contact(box, c){
+  if(!c) return;
+  var d=el("div","ct"); d.appendChild(document.createTextNode("📞 "));
+  tel(c).split("\u0001").forEach(function(p,i){
+    if(i%2){ var a=el("a",null,p); a.href="tel:"+p.replace(/\D/g,""); d.appendChild(a);} else d.appendChild(document.createTextNode(p));
+  });
+  box.appendChild(d);
+}
+function fmtD(d){ if(!d) return ""; var p=d.split("-"); return p[1]+"/"+p[0]; }
+function card(it, web){
+  var b=el("div","it"+(web?" web":""));
+  if(web){
+    var bt = it.action==="cancel" ? ["cancel","⚠️ דווח שהשיעור הופסק — טרם אומת"] : it.action==="update" ? ["upd","✏️ עדכון מגולש — טרם אומת"] : ["new","🆕 נוסף ע\"י גולש — טרם אומת"];
+    b.appendChild(el("span","badge "+bt[0],bt[1]));
+  }
+  b.appendChild(el("div","tm","⏰ "+[web?it.days:"",it.t].filter(Boolean).join(" | ")));
+  var pp=String(it.p||"").split(" — "), adr=pp.length>1&&/\d/.test(pp[1])?pp[1]:(KADDR[normP(pp[0])]||(pp.length===1&&/\d/.test(pp[0])?pp[0]:""));
+  var pl=el("div","pl","📍 "); if(adr) pl.appendChild(wazeLink(it.p, adr)); else pl.appendChild(document.createTextNode(it.p)); b.appendChild(pl);
+  if(it.s) b.appendChild(el("div","sb","📖 "+it.s));
+  if(it.r) b.appendChild(el("div","rb","👤 "+it.r));
+  if(web && it.aud) b.appendChild(el("div","rb","👥 "+it.aud));
+  if(it.n) b.appendChild(el("div","nt",it.n));
+  contact(b, it.c);
+  if(it.l && /^https:\/\//.test(it.l)){ var a=el("a","zoom","🖥️ קישור להצטרפות"); a.href=it.l; a.target="_blank"; a.rel="noopener"; b.appendChild(a); }
+  if(!web && it.d) b.appendChild(el("div","src","📲 עודכן לפי הודעה מ-"+fmtD(it.d)));
+  b.dataset.q=[it.t,it.days,it.p,it.s,it.r,it.n,it.c,it.aud].join(" ");
+  return b;
+}
+function render(){
+  var root=document.getElementById("cats"), toc=document.getElementById("toc");
+  root.innerHTML=""; toc.innerHTML=""; var total=0, ncat=0;
+  var byCat={}; live.forEach(function(x){ (byCat[x.cat]=byCat[x.cat]||[]).push(x); });
+  var cats=data.cats.slice();
+  Object.keys(byCat).forEach(function(k){ if(!cats.some(function(c){return c.key===k;})) cats.push({key:k,icon:"🆕",title:CATN[k]||k,sub:"",groups:[]}); });
+  cats.forEach(function(c){
+    var n=0; c.groups.forEach(function(g){ n+=cnt(g.items); }); n+=(byCat[c.key]||[]).length;
+    if(!n) return;
+    var s=el("section","cat"); s.id=c.key; s.style.setProperty("--c",col(c.key)); total+=n; ncat++;
+    var h=el("header"); h.appendChild(el("span","ic",c.icon));
+    var hd=el("div"); hd.appendChild(el("h2",null,c.title)); if(c.sub) hd.appendChild(el("p",null,c.sub)); h.appendChild(hd);
+    h.appendChild(el("span","cnt",n+(n===1?" שיעור":" שיעורים"))); s.appendChild(h);
+    if(byCat[c.key]){ s.appendChild(el("div","grp","🆕 נוסף לאחרונה ע\"י הגולשים")); var w=el("div","items"); byCat[c.key].forEach(function(x){ w.appendChild(card(x,true)); }); s.appendChild(w); }
+    c.groups.forEach(function(g){
+      if(!g.items.length) return;
+      if(g.day){
+        if(!s.querySelector(".dnav")){ var nv=el("div","dnav"); c.groups.forEach(function(x){ if(!x.day||!x.items.length) return; var a=el("a",null,x.title); a.href="#"+c.key+"-d"+x.day; a.style.setProperty("--d",DCOL[x.day]); nv.appendChild(a); }); s.appendChild(nv); }
+        var bd=el("div","dband grp"); bd.id=c.key+"-d"+g.day; bd.style.setProperty("--d",DCOL[g.day]); bd.appendChild(el("b",null,(g.day===7?"🕯️ ":"📅 ")+g.title)); var k=g.items.length; bd.appendChild(el("span",null,k+(k===1?" שיעור":" שיעורים"))); s.appendChild(bd);
+      } else if(g.title) s.appendChild(el("div","grp",g.title));
+      var w=el("div","items"); if(g.day) w.style.setProperty("--c",DCOL[g.day]); g.items.forEach(function(it){ w.appendChild(card(it,false)); }); s.appendChild(w);
+    });
+    root.appendChild(s);
+    var li=el("li"), a=el("a",null,c.icon+" "+c.title); a.href="#"+c.key; a.style.setProperty("--c",col(c.key)); a.appendChild(el("i",null,n)); li.appendChild(a); toc.appendChild(li);
+  });
+  var st=document.getElementById("stats"); st.innerHTML="";
+  [[total,"שיעורים קבועים"],[ncat,"נושאים"],["🤖","מוסיפים שיעור בבוט"]].forEach(function(x){ var d=el("div"); d.appendChild(el("b",null,x[0])); d.appendChild(el("span",null,x[1])); st.appendChild(d); });
+  filter();
+}
+function filter(){
+  var q=document.getElementById("q").value.trim().replace(/["'׳״]/g,"");
+  var words=q?q.split(/\s+/):[], any=false;
+  document.querySelectorAll("section.cat").forEach(function(s){
+    var shown=0;
+    s.querySelectorAll(".it").forEach(function(b){
+      var t=b.dataset.q.replace(/["'׳״]/g,"");
+      var ok=words.every(function(w){ return t.indexOf(w)>=0; });
+      b.classList.toggle("hidden",!ok); if(ok) shown++;
+    });
+    s.querySelectorAll(".items").forEach(function(w){ w.classList.toggle("hidden", !w.querySelector(".it:not(.hidden)")); w.previousElementSibling && w.previousElementSibling.classList.contains("grp") && w.previousElementSibling.classList.toggle("hidden", !w.querySelector(".it:not(.hidden)")); });
+    s.classList.toggle("hidden",!shown); if(shown) any=true;
+  });
+  document.getElementById("none").classList.toggle("hidden", any || !words.length);
+}
+document.getElementById("q").addEventListener("input", filter);
+function loadLive(){
+  return fetch(API+"/list?board=shiurim",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){ live=(d&&d.items)||[]; }).catch(function(){ live=[]; });
+}
+fetch(DATA,{cache:"no-cache"}).then(function(r){return r.json();}).then(function(d){ data=d; if(!data.ai){ document.querySelector(".hero").classList.add("noai"); return [d]; } document.getElementById("ask").classList.remove("hidden"); return loadLive().then(function(){ return [d]; }); }).then(function(r){
+  if(data.updated){ var p=data.updated.split("-"); document.getElementById("meta").textContent="עודכן "+p[2]+"."+p[1]+"."+p[0]; }
+  render();
+}).catch(function(){ document.getElementById("cats").innerHTML='<div class="empty">לא הצלחנו לטעון את השיעורים. נסו לרענן את הדף.</div>'; });
+
+/* ---- the AI window ---- */
+var sid=(function(){ try{ var s=sessionStorage.getItem("ata_sid"); if(s) return s; }catch(e){} var s=""; for(var i=0;i<20;i++) s+="abcdefghijklmnopqrstuvwxyz0123456789"[Math.floor(Math.random()*36)]; try{ sessionStorage.setItem("ata_sid",s);}catch(e){} return s; })();
+var msgs=[], busy=false;
+var chat=document.getElementById("chat"), inp=document.getElementById("inp"), send=document.getElementById("send");
+function bubble(r,t,cls){ var m=el("div","msg "+r+(cls?" "+cls:""),t); chat.appendChild(m); chat.scrollTop=chat.scrollHeight; return m; }
+var ERR={limit:"הגענו למגבלת ההודעות לשעה הזו. נסו שוב מאוחר יותר, או התקשרו ל-052-7139520.",expired:"עבר זמן רב מדי. כתבו שוב את הפרטים בבקשה.",full:"יש כרגע הרבה תוספות שממתינות לבדיקה. נסו שוב בעוד יום-יומיים."};
+function post(path, body){
+  return fetch(API+path,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}).then(function(r){ return r.json().then(function(d){ if(!r.ok) throw d; return d; }); });
+}
+function confirmCard(e){
+  var box=el("div","confirm"); box.style.setProperty("--c",col(e.cat));
+  box.appendChild(el("div",null,"כך זה יופיע בדף, בחלק \""+(CATN[e.cat]||e.cat)+"\":"));
+  box.appendChild(card(e,true));
+  var who=el("div","who");
+  var nm=el("input"); nm.placeholder="השם שלך (לא חובה, לא יפורסם)"; nm.maxLength=60;
+  var ph=el("input"); ph.placeholder="טלפון לבירור (לא חובה, לא יפורסם)"; ph.maxLength=30; ph.inputMode="tel";
+  who.appendChild(nm); who.appendChild(ph); box.appendChild(who);
+  var acts=el("div","acts");
+  var ok=el("button","btn ok","✅ נכון, להוסיף לדף"), fix=el("button","btn ghost","✏️ צריך לתקן");
+  acts.appendChild(ok); acts.appendChild(fix); box.appendChild(acts);
+  ok.onclick=function(){
+    ok.disabled=fix.disabled=true;
+    post("/save",{sid:sid,by:nm.value,byc:ph.value}).then(function(d){
+      box.remove(); bubble("a","תודה רבה! השיעור נוסף לדף ✨ הוא מופיע עכשיו בחלק \""+(CATN[e.cat]||e.cat)+"\". יש עוד שיעור? אפשר לכתוב כאן.");
+      msgs=[]; live.push(d.item); render();
+      var t=document.getElementById(d.item.cat); if(t) setTimeout(function(){ t.scrollIntoView({behavior:"smooth"}); }, 900);
+    }).catch(function(d){ ok.disabled=fix.disabled=false; bubble("a",ERR[d&&d.error]||"משהו השתבש בשמירה. נסו שוב.","err"); });
+  };
+  fix.onclick=function(){ box.remove(); bubble("a","מה צריך לתקן?"); msgs.push({r:"a",t:"מה צריך לתקן?"}); inp.focus(); };
+  chat.appendChild(box); chat.scrollTop=chat.scrollHeight;
+}
+function go(){
+  var t=inp.value.trim(); if(!t||busy) return;
+  busy=true; send.disabled=true; inp.value="";
+  bubble("u",t); msgs.push({r:"u",t:t});
+  var typing=el("div","typing","✍️ רגע, בודק…"); chat.appendChild(typing); chat.scrollTop=chat.scrollHeight;
+  post("/chat",{board:"shiurim",sid:sid,msgs:msgs}).then(function(d){
+    typing.remove();
+    if(d.reply){ bubble("a",d.reply); msgs.push({r:"a",t:d.reply}); }
+    if(d.kind==="confirm" && d.entry) confirmCard(d.entry);
+    if(d.kind==="off") msgs=[];
+  }).catch(function(d){ typing.remove(); msgs.pop(); if(!inp.value.trim()) inp.value=t; bubble("a",ERR[d&&d.error]||"לא הצלחתי להתחבר כרגע. נסו שוב בעוד רגע, או התקשרו ל-052-7139520.","err"); })
+  .then(function(){ busy=false; send.disabled=false; inp.focus(); });
+}
+send.onclick=go;
+})();
+</script>
+<script src="promo.js?v=15" defer></script>
+</body>
+</html>
